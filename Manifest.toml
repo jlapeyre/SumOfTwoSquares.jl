@@ -1,0 +1,23 @@
+# This file is machine-generated - editing it directly is not advised
+
+julia_version = "1.12.3"
+manifest_format = "2.0"
+project_hash = "5dd9aa5e0d8035c3b40e7edb7ca20151814a96fe"
+
+[[deps.IntegerMathUtils]]
+git-tree-sha1 = "4c1acff2dc6b6967e7e750633c50bc3b8d83e617"
+uuid = "18e54dd8-cb9d-406c-a71d-865a43cbb235"
+version = "0.1.3"
+
+[[deps.Primes]]
+deps = ["IntegerMathUtils"]
+git-tree-sha1 = "c152c5058aced2692ca33d6bbe9d199d63eb01d6"
+repo-rev = "ffe33dec8d6da619faa373ecb9baf9014bd82d85"
+repo-url = "https://github.com/JuliaMath/Primes.jl"
+uuid = "27ebfcd6-29c5-5fa9-bf4b-fb8fc14df3ae"
+version = "0.5.7"
+
+[[deps.SumOfTwoSquares]]
+path = "."
+uuid = "859de66d-56a1-48a2-935c-3214576b785d"
+version = "1.0.0-DEV"
